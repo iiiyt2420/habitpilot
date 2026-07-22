@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const HabitPilotApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class HabitPilotApp extends StatelessWidget {
+  const HabitPilotApp({super.key});
 
   // This widget is the root of your application.
   @override
